@@ -1,0 +1,97 @@
+[13:45:17] start: scene=HOME home=False buttons=36
+[13:45:17] not on clean hub at start -> bouncing
+[13:45:26] 'Last Match' left the hub -> overlay
+[13:45:37] 'Secondary Nav-img' left the hub -> overlay
+[13:45:49] 'Stadium' left the hub -> overlay
+[13:46:01] 'Close' left the hub -> overlay
+[13:46:12] 'QuickTraining' left the hub -> scene=HOME
+[13:46:13] STUCK after 'QuickTraining': could not return to clean hub (overlay=False, nav=False, buttons=2)
+[13:46:15] 'Secondary Nav-img' left the hub -> scene=HOME
+[13:46:18] 'Secondary Nav-img' left the hub -> overlay
+[13:46:21] STUCK after 'Secondary Nav-img': could not return to clean hub (overlay=True, nav=False, buttons=70)
+[13:46:23] 'PlusButton' left the hub -> overlay
+[13:46:41] 'Squad' left the hub -> overlay
+[13:46:46] 'Event' left the hub -> overlay
+[13:46:51] 'Market' left the hub -> overlay
+[13:46:55] 'Slider Extender' left the hub -> overlay
+[13:47:11] 'Secondary Nav' left the hub -> overlay
+[13:47:29] 'GoTo' left the hub -> overlay
+[13:47:39] 'Slider Extender' left the hub -> overlay
+[13:47:45] STUCK after 'Slider Extender': could not return to clean hub (overlay=True, nav=True, buttons=14)
+[13:47:47] 'Stadium' left the hub -> overlay
+[13:47:55] 'Heads' left the hub -> overlay
+[13:48:04] 'Continue' left the hub -> overlay
+[13:48:16] time up after 433 clicks
+
+======================================================================
+HOME-SCREEN FUZZ REPORT
+======================================================================
+duration:        3.0 min
+total clicks:    433
+click errors:    0
+buttons clicked: 57 unique
+faults found:    0
+stuck screens:   3 distinct (6 events)
+
+--- coverage (button : clicks, times-it-left-the-hub) ---
+    53x  nav=3   'Secondary Nav-img'              Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav/img - Secondary Nav-img
+    38x  nav=1   'Secondary Nav'                  Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav
+    23x  nav=0   'Home-OpponentStats/PlayerThing' Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/cont - DefaultMatchPanel/cont - Team 1/TeamLogo/btn-Home-OpponentStats/PlayerThing
+    23x  nav=1   'Last Match'                     Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Last Match
+    22x  nav=0   'Prep Holder'                    Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/Prep Holder
+    15x  nav=0   'Go Forward'                     Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Event/Event Coming soon/cont - Heading/btn - Go Forward
+    15x  nav=1   'Squad'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenBottomNavBar/cont - Squad
+    14x  nav=0   'Away-OpponentStats/PlayerThing' Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/cont - DefaultMatchPanel/cont - Team 2/TeamLogo/btn-Away-OpponentStats/PlayerThing
+    14x  nav=1   'Event'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Event
+    14x  nav=0   'Continue'                       Canvas/SafeAreaHomeScreen/HomeScreen/Journey Slider/cont - Journey Slider/Part2/btn - Continue
+    14x  nav=0   'Match'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenBottomNavBar/cont - Match
+    12x  nav=0   'Fixtures'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Fixtures
+    11x  nav=1   'Market'                         Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenBottomNavBar/cont - Market
+    11x  nav=2   'Slider Extender'                Canvas/SafeAreaHomeScreen/HomeScreen/Journey Slider/cont - Journey Slider/Part1/btn - Slider Extender
+    11x  nav=0   'DefaultMatchPanel'              Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/cont - DefaultMatchPanel
+    10x  nav=1   'QuickTraining'                  
+    10x  nav=1   'Stadium'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenBottomNavBar/cont - Stadium
+     8x  nav=0   'Finance'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeHQScreen/cont - Home Practice/cont - Home HQ/cont - Details/cont - Finance
+     7x  nav=0   'Practice'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenBottomNavBar/cont - Practice
+     6x  nav=1   'Close'                          Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/img - Close
+     6x  nav=0   'GreyBox'                        Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/Tab Selector/cont - Prep/img - GreyBox
+     5x  nav=1   'GoTo'                           Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/cont - Content/Match Prep Obj/MatchPreparationScreen/cont - Prep Extended/Scroll View/Viewport/Content/ver - Tasks/InjuredPlayerRow/btn - GoTo
+     5x  nav=1   'Stadium'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeHQScreen/cont - Home Practice/cont - Home HQ/cont - Details/cont - Stadium
+     5x  nav=1   'PlusButton'                     Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingResultsScreen/cont - NewspaperPanel/PlayerScrollView/Viewport/Content/cont - Players/TrainingResultsPlayerRow(Clone)/Cont - CurrencySink Button/btn - PlusButton
+     5x  nav=0   'Squad'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeSquadScreen/cont - Home Squad/cont - Details/cont - Squad
+     5x  nav=0   'Recruit'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeSquadScreen/cont - Home Squad/cont - Details/cont - Recruit
+     5x  nav=0   'Go Forward'                     Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeSquadScreen/cont - Home Squad/cont - Details/cont - Tactics/cont - Heading/btn - Go Forward
+     4x  nav=0   'Shop'                           Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Shop
+     4x  nav=0   'GreyBox'                        Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/Tab Selector/cont - Opponent/img - GreyBox
+     4x  nav=0   'Bowling Strategy'               Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/TacticsScreen/cont - Contetnt/cont - Tactics/cont - Bowling Strategy
+     3x  nav=0   'Auction'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Auction
+     3x  nav=0   'GoTo'                           Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/cont - Content/Match Prep Obj/MatchPreparationScreen/cont - Prep Extended/Scroll View/Viewport/Content/ver - Tasks/PlayerSalaryRow/btn - GoTo
+     3x  nav=0   'GoTo'                           Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/cont - Content/Match Prep Obj/MatchPreparationScreen/cont - Prep Extended/Scroll View/Viewport/Content/ver - Tasks/FitnessPlayerRow/btn - GoTo
+     3x  nav=0   'GoTo'                           Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/cont - Content/Match Prep Obj/MatchPreparationScreen/cont - Prep Extended/Scroll View/Viewport/Content/ver - Tasks/AttributePointsRow/btn - GoTo
+     3x  nav=0   'Row'                            Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingResultsScreen/cont - NewspaperPanel/PlayerScrollView/Viewport/Content/cont - Players/TrainingResultsPlayerRow(Clone)/Row
+     3x  nav=0   'Squad'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Squad
+     3x  nav=0   'Bat First'                      Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/TacticsScreen/cont - Contetnt/cont - Preferences/cont - Starting Preference/cont - Starting Preference/cont - Bat First
+     3x  nav=0   'Tails'                          Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/TacticsScreen/cont - Contetnt/cont - Preferences/cont - Coin Toss/Tails
+     2x  nav=0   'Scorecard'                      Canvas/SafeAreaHomeScreen/HomeScreen/Post Match Screen/cont - Post Match/cont - Selector/cont - Scorecard
+     2x  nav=0   '2nd Inn'                        Canvas/SafeAreaHomeScreen/HomeScreen/Post Match Screen/cont - Post Match/Post match Scorecard/cont - Data/cont - Selector/cont - 2nd Inn
+     2x  nav=0   'Close'                          Canvas/SafeAreaHomeScreen/HomeScreen/Post Match Screen/cont - Post Match/img - Close
+     2x  nav=0   'cont -Assign Overs'             Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont -Assign Overs
+     2x  nav=0   'GoTo'                           Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/cont - Content/Match Prep Obj/MatchPreparationScreen/cont - Prep Extended/Scroll View/Viewport/Content/ver - Tasks/CaptainMoraleRow/btn - GoTo
+     2x  nav=0   'Finance'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Finance
+     2x  nav=0   'Tactics'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeSquadScreen/cont - Home Squad/cont - Details/cont - Tactics
+     2x  nav=0   'Assign Overs'                   Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeSquadScreen/cont - Home Squad/cont - Details/cont - Assign Overs
+     2x  nav=0   'Bowl First'                     Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/TacticsScreen/cont - Contetnt/cont - Preferences/cont - Starting Preference/cont - Starting Preference/cont - Bowl First
+     2x  nav=1   'Heads'                          Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/TacticsScreen/cont - Contetnt/cont - Preferences/cont - Coin Toss/Heads
+     2x  nav=0   'Batting Strategy'               Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/TacticsScreen/cont - Contetnt/cont - Tactics/cont - Batting Strategy
+     1x  nav=0   'Settings'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Settings
+     1x  nav=0   'Match'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Match
+     1x  nav=0   'Training'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomePracticeScreen/cont - Home Practice/cont - Home Practice/cont - Details/cont - Training
+     1x  nav=0   'ConfirmButton'                  Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/UseAllRestPackConfirmationPopup/cont - ConfirmationPopUp/cont - ConfirmationPopUp/btn - ConfirmButton
+     1x  nav=0   'GoTo'                           Canvas/SafeAreaHomeScreen/HomeScreen/Match Preparation Screen With Opponent Details/Holder/cont - Content/Match Prep Obj/MatchPreparationScreen/cont - Prep Extended/Scroll View/Viewport/Content/ver - Tasks/BattingOrderRow/btn - GoTo
+     1x  nav=0   'Home'                           Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Home
+     1x  nav=1   'Continue'                       Canvas/SafeAreaHomeScreen/HomeScreen/FeatureUnlockAnimation/ContFeature_Unlock/btn - Continue
+     1x  nav=0   'Practice Matches'               Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomePracticeScreen/cont - Home Practice/cont - Home Practice/cont - Details/cont - Practice Matches
+--- STUCK SCREENS (could not bounce back to hub) ---
+  x2   cause='QuickTraining' scene=HOME  could not return to clean hub (overlay=False, nav=False, buttons=2)
+  x1   cause='Secondary Nav-img' scene=HOME  could not return to clean hub (overlay=True, nav=False, buttons=70)
+  x3   cause='Slider Extender' scene=HOME  could not return to clean hub (overlay=True, nav=True, buttons=14)

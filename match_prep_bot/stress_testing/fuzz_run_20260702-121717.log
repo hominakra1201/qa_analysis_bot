@@ -1,0 +1,196 @@
+[12:16:47] start: scene=HOME home=True buttons=17
+[12:16:48] FAULT after 'Fixtures': <color=orange>INFO - [AIBidService] tick#1015 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:48] FAULT after 'Prep Holder': <color=orange>INFO - [AIBidService] tick#1016 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:49] FAULT after 'Fixtures': <color=orange>INFO - [AIBidService] tick#1017 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:50] FAULT after 'Button': <color=orange>INFO - [AIBidService] tick#1018 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1961,0.0209] rol
+[12:16:51] FAULT after 'Button': <color=orange>INFO - [AIBidService] tick#1019 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:52] FAULT after 'Button': <color=orange>INFO - [AIBidService] tick#1020 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:53] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1021 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:54] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1022 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:56] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1023 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1936,0.0234] rol
+[12:16:56] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1024 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:57] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1025 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:16:58] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1026 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:00] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1027 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:00] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1028 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1911,0.0259] rol
+[12:17:01] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1029 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:02] FAULT after 'Purchase Button': <color=orange>INFO - [AIBidService] tick#1030 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:05] FAULT after 'Slider Extender': <color=orange>INFO - [AIBidService] tick#1031 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:05] FAULT after 'Slider Extender': <color=orange>INFO - [AIBidService] tick#1032 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:05] FAULT after 'Go Forward': <color=orange>INFO - [AIBidService] tick#1033 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1886,0.0284] rol
+[12:17:07] FAULT after 'Fixtures': <color=orange>INFO - [AIBidService] tick#1034 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:07] FAULT after 'Practice': <color=orange>INFO - [AIBidService] tick#1035 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:09] FAULT after 'SwitcherButton': <color=orange>INFO - [AIBidService] tick#1036 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:09] FAULT after 'Secondary Nav-img': <color=orange>INFO - [AIBidService] tick#1037 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:11] FAULT after 'PlusButton': <color=orange>INFO - [AIBidService] tick#1038 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1861,0.0309] rol
+[12:17:12] FAULT after 'CaptainButton': <color=orange>INFO - [AIBidService] tick#1039 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:12] FAULT after 'CaptainButton': <color=orange>INFO - [AIBidService] tick#1040 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:13] FAULT after 'BlackOverlay': <color=orange>INFO - [AIBidService] tick#1041 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:14] FAULT after 'Scouting Button': <color=orange>INFO - [AIBidService] tick#1042 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:16] FAULT after 'Secondary Nav': <color=orange>INFO - [AIBidService] tick#1043 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1836,0.0334] rol
+[12:17:17] FAULT after 'Auction Button': <color=orange>INFO - [AIBidService] tick#1044 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 l
+[12:17:17] time up after 69 clicks
+
+======================================================================
+HOME-SCREEN FUZZ REPORT
+======================================================================
+duration:        0.5 min
+total clicks:    69
+click errors:    0
+buttons clicked: 31 unique
+faults found:    30
+stuck events:    0
+
+--- coverage (button : clicks, navigations-off-home) ---
+     9x  nav=0   'Purchase Button'                Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Gold/Grid/Shop Currency Prefab - IAP(Clone)/Holder/Purchase Button
+     8x  nav=0   'Purchase Button'                Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Injury pack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+     6x  nav=0   'Button'                         Canvas/SafeAreaHomeScreen/HomeScreen/Screens/League And Fixtures(Clone)/League - Standings Screen/Scroll View/Viewport/cont - Table/League Standings Team Row Handler Varient(Clone)/cont - remaining/TeamLogo/Button
+     4x  nav=0   'Purchase Button'                Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Restpack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+     4x  nav=0   'Secondary Nav'                  Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav
+     3x  nav=0   'Fixtures'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Fixtures
+     3x  nav=0   'Purchase Button'                Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Cash/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+     3x  nav=0   'CaptainButton'                  Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/CaptainButton
+     3x  nav=0   'PlusButton'                     Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/PlusButton
+     2x  nav=0   'Away-OpponentStats/PlayerThing' Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/cont - DefaultMatchPanel/cont - Team 2/TeamLogo/btn-Away-OpponentStats/PlayerThing
+     2x  nav=0   'INJURY'                         Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/cont - Selector/Button Holder/cont - INJURY
+     2x  nav=0   'Secondary Nav-img'              Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav/img - Secondary Nav-img
+     2x  nav=0   'Scouting Button'                Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/cont - Plus Sign Dropdown/cont - Scouting Button
+     1x  nav=0   'DefaultMatchPanel'              Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/cont - DefaultMatchPanel
+     1x  nav=0   'Prep Holder'                    Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/Prep Holder
+     1x  nav=0   'Deny'                           Shop Purchase Confirmation Popup/Shop Popup/cont - ConfirmationPopUp/Btn - Deny
+     1x  nav=0   'BlackOverlay'                   Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Tactics/FeatureGuard/BlackOverlay
+     1x  nav=0   'Purchase Button'                Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Free titems/Grid/Shop Currency - Free product Variant(Clone)/Holder/Purchase Button
+     1x  nav=0   'Slider Extender'                Canvas/SafeAreaHomeScreen/HomeScreen/Journey Slider/cont - Journey Slider/Part1/btn - Slider Extender
+     1x  nav=0   'Go Forward'                     Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Event/Event Coming soon/cont - Heading/btn - Go Forward
+     1x  nav=0   'Event'                          Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Event
+     1x  nav=0   'Fixtures'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Fixtures
+     1x  nav=0   'Settings'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Settings
+     1x  nav=0   'Practice'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Practice
+     1x  nav=0   'cont -Assign Overs'             Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont -Assign Overs
+     1x  nav=0   'Training'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Training
+     1x  nav=0   'SwitcherButton'                 Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/SwitchPanel/SwitcherButton
+     1x  nav=0   'BlackOverlay'                   Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/cont - Plus Sign Dropdown/cont - Assistant Button/FeatureGuard/BlackOverlay
+     1x  nav=0   'Overview Button'                Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/SwitchPanel/DropDownMenuPanel/cont - Drop Down Menu/cont - Overview Button
+     1x  nav=0   'MoraleButton'                   Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/SwitchPanel/DropDownMenuPanel/cont - Drop Down Menu/cont - MoraleButton
+     1x  nav=0   'Auction Button'                 Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/cont - Plus Sign Dropdown/cont - Auction Button
+
+--- FAULTS (button -> Editor.log) ---
+  button='Fixtures' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Fixtures
+      <color=orange>INFO - [AIBidService] tick#1015 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Prep Holder' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/Prep Holder
+      <color=orange>INFO - [AIBidService] tick#1016 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Fixtures' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Fixtures
+      <color=orange>INFO - [AIBidService] tick#1017 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/League And Fixtures(Clone)/League - Standings Screen/Scroll View/Viewport/cont - Table/League Standings Team Row Handler Varient(Clone)/cont - remaining/TeamLogo/Button
+      <color=orange>INFO - [AIBidService] tick#1018 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1961,0.0209] rollPassed=0 loopExceptions=0</color>
+
+  button='Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/League And Fixtures(Clone)/League - Standings Screen/Scroll View/Viewport/cont - Table/League Standings Team Row Handler Varient(Clone)/cont - remaining/TeamLogo/Button
+      <color=orange>INFO - [AIBidService] tick#1019 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/League And Fixtures(Clone)/League - Standings Screen/Scroll View/Viewport/cont - Table/League Standings Team Row Handler Varient(Clone)/cont - remaining/TeamLogo/Button
+      <color=orange>INFO - [AIBidService] tick#1020 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Cash/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1021 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Injury pack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1022 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Gold/Grid/Shop Currency Prefab - IAP(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1023 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1936,0.0234] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Gold/Grid/Shop Currency Prefab - IAP(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1024 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Injury pack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1025 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Gold/Grid/Shop Currency Prefab - IAP(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1026 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Restpack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1027 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Cash/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1028 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1911,0.0259] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Injury pack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1029 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Purchase Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/Shop Screen UI/Scroll Holder/Scroll Area/Scroll View/Viewport/Content/Shop Purchase Holder Injury pack/Grid/Shop Currency - In game currency Variant(Clone)/Holder/Purchase Button
+      <color=orange>INFO - [AIBidService] tick#1030 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Slider Extender' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Journey Slider/cont - Journey Slider/Part1/btn - Slider Extender
+      <color=orange>INFO - [AIBidService] tick#1031 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Slider Extender' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Journey Slider/cont - Journey Slider/Part1/btn - Slider Extender
+      <color=orange>INFO - [AIBidService] tick#1032 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Go Forward' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenPages/HomeMatchScreen/cont - Home Match/cont - Details/WithEvent/cont - Event/Event Coming soon/cont - Heading/btn - Go Forward
+      <color=orange>INFO - [AIBidService] tick#1033 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1886,0.0284] rollPassed=0 loopExceptions=0</color>
+
+  button='Fixtures' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Fixtures
+      <color=orange>INFO - [AIBidService] tick#1034 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Practice' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Practice
+      <color=orange>INFO - [AIBidService] tick#1035 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='SwitcherButton' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/SwitchPanel/SwitcherButton
+      <color=orange>INFO - [AIBidService] tick#1036 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Secondary Nav-img' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav/img - Secondary Nav-img
+      <color=orange>INFO - [AIBidService] tick#1037 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='PlusButton' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/PlusButton
+      <color=orange>INFO - [AIBidService] tick#1038 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1861,0.0309] rollPassed=0 loopExceptions=0</color>
+
+  button='CaptainButton' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/CaptainButton
+      <color=orange>INFO - [AIBidService] tick#1039 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='CaptainButton' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/CaptainButton
+      <color=orange>INFO - [AIBidService] tick#1040 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='BlackOverlay' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/cont - Plus Sign Dropdown/cont - Assistant Button/FeatureGuard/BlackOverlay
+      <color=orange>INFO - [AIBidService] tick#1041 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Scouting Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/cont - Plus Sign Dropdown/cont - Scouting Button
+      <color=orange>INFO - [AIBidService] tick#1042 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>
+
+  button='Secondary Nav' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav
+      <color=orange>INFO - [AIBidService] tick#1043 parallel done timeSkipped=0 probComputed=14 probRange=[-0.1836,0.0334] rollPassed=0 loopExceptions=0</color>
+
+  button='Auction Button' scene=HOME
+    path=Canvas/SafeAreaHomeScreen/HomeScreen/Screens/Squad Screen(Clone)/SquadScreenDragAndDrop/PlusButtonInteractionPanel/cont - Plus Sign Dropdown/cont - Auction Button
+      <color=orange>INFO - [AIBidService] tick#1044 parallel done timeSkipped=14 probComputed=0 probRange=[n/a] rollPassed=0 loopExceptions=0</color>

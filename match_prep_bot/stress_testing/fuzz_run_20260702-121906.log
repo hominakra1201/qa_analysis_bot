@@ -1,0 +1,83 @@
+[12:18:35] start: scene=HOME home=True buttons=11
+[12:18:38] 'Practice' left home -> scene=HOME
+[12:18:38] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:39] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:40] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:41] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:42] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:42] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:43] STUCK: could not return home (scene=HOME)
+[12:18:45] 'Secondary Nav-img' left home -> scene=HOME
+[12:18:45] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:46] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:47] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:48] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:49] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:50] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:53] 'PlusButton' left home -> scene=HOME
+[12:18:53] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:54] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:55] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:55] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:56] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:56] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:57] STUCK: could not return home (scene=HOME)
+[12:18:58] 'Secondary Nav-img' left home -> scene=HOME
+[12:18:58] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:18:59] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:19:00] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:19:02] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:19:03] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:19:04] STUCK on scene=HOME (no way back found) -> re-snapshot
+[12:19:06] time up after 31 clicks
+
+======================================================================
+HOME-SCREEN FUZZ REPORT
+======================================================================
+duration:        0.5 min
+total clicks:    31
+click errors:    0
+buttons clicked: 12 unique
+faults found:    0
+stuck events:    26
+
+--- coverage (button : clicks, navigations-off-home) ---
+     8x  nav=0   'Secondary Nav'                  Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav
+     7x  nav=2   'Secondary Nav-img'              Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenTopRecource Bar/img - Secondary Nav/img - Secondary Nav-img
+     4x  nav=0   'Row'                            Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingResultsScreen/cont - NewspaperPanel/PlayerScrollView/Viewport/Content/cont - Players/TrainingResultsPlayerRow(Clone)/Row
+     2x  nav=0   'QuickTraining'                  Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingHomeScreen/cont - Big Panel/cont - Quick Training/btn - QuickTraining
+     2x  nav=1   'Practice'                       Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Practice
+     2x  nav=1   'PlusButton'                     Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingResultsScreen/cont - NewspaperPanel/PlayerScrollView/Viewport/Content/cont - Players/TrainingResultsPlayerRow(Clone)/Cont - CurrencySink Button/btn - PlusButton
+     1x  nav=0   'CustomTraining'                 Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingHomeScreen/cont - Big Panel/cont - Custom Training/btn - CustomTraining
+     1x  nav=0   'BlackOverlay'                   Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingHomeScreen/cont - Big Panel/cont - Custom Training/FeatureGuard/BlackOverlay
+     1x  nav=0   '2xTraining'                     Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingHomeScreen/cont - Big Panel/cont - Quick Training/cont - 2xTraining
+     1x  nav=0   'Shop'                           Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Shop
+     1x  nav=0   'Tactics'                        Canvas/SafeAreaHomeScreen/HomeScreen/HomeScreenSecondaryNavigationPanel/cont - Secondary Nav Bar/cont - Options/Scroll View/Viewport/Content/ver - Options/cont - Tactics
+     1x  nav=0   'TryAgainButton'                 Canvas/SafeAreaHomeScreen/HomeScreen/Screens/TrainingScreen(Clone)/TrainingResultsScreen/cont - NewspaperPanel/btn - TryAgainButton
+--- STUCK EVENTS ---
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  could not return home after 6 tries
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=70
+  scene=HOME  no nav/back button; buttons=70
+  scene=HOME  no nav/back button; buttons=70
+  scene=HOME  no nav/back button; buttons=70
+  scene=HOME  no nav/back button; buttons=70
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  could not return home after 6 tries
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=2
+  scene=HOME  no nav/back button; buttons=72
+  scene=HOME  no nav/back button; buttons=72
+  scene=HOME  no nav/back button; buttons=72
+  scene=HOME  no nav/back button; buttons=72
